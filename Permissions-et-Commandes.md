@@ -1,17 +1,18 @@
+# Commandes et Permissions
+
 Voici la liste des commandes accompagné de leur permissions et de leur description.
 
 (Les maires et maires fondateurs ont de base les permissions "ville.mayor"
 
-Villes:
+### Villes:
+- /ville add [nom de la ville] [nom du joueur]  | city.manage | Créer une nouvelle ville.
+- /ville remove [nom de la ville] [nom du joueur]  | city.manage | Supprime une ville.
+- /ville mayor [nom de la ville] [nom du joueur] | city.mayor | Défini le maire d'une ville.
+- /ville founder [nom de la ville] [nom du joueur] | city.mayor | Défini le maire-fondateur d'une ville.
 
-/ville add [nom de la ville] [nom du joueur] | city.manage | Créer une nouvelle ville.
-/ville remove [nom de la ville] [nom du joueur] | city.manage | Supprime une ville.
-/ville mayor [nom de la ville] [nom du joueur] | city.mayor | Défini le maire d'une ville.
-/ville founder [nom de la ville] [nom du joueur] | city.mayor | Défini le maire-fondateur d'une ville.
-Résidents:
+### Résidents:
+- /resident add [nom de la ville] [nom du joueur] | city.mayor | Ajoute un résident dans une ville.
+- /resident remove [nom de la ville] [nom du joueur] | city.mayor | Supprime un résident d'une ville.
 
-/resident add [nom de la ville] [nom du joueur] | city.mayor | Ajoute un résident dans une ville.
-/resident remove [nom de la ville] [nom du joueur] | city.mayor | Supprime un résident d'une ville.
-Système:
-
-/mstown reload | mstown.admin | Recharge les configs.
+### Système:
+- /mstown reload | mstown.admin | Recharge les configs.
