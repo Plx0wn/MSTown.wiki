@@ -2,7 +2,7 @@
 
 Voici la liste des commandes accompagné de leur permissions et de leur description.
 
-(Les maires et maires fondateurs ont de base les permissions "ville.mayor"
+**(Les maires et maires fondateurs ont de base les permissions "ville.mayor")**
 
 ### Villes:
 - /ville add [nom de la ville] [nom du joueur]  | city.manage | Créer une nouvelle ville.
